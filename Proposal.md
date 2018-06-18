@@ -21,7 +21,7 @@ This game will consist of a single screen made mostly with canvas, current count
 
 Page will have Start button to start the game.
 
-![wireframes](js_wireframes.png)
+[[https://github.com/clustermass/sea-raider/blob/master/sea_raider.jpg]]
 
 ### Architecture and Technologies
 
