@@ -30,40 +30,40 @@ This project will be implemented with the following technologies:
 - Vanilla JavaScript for overall structure and game logic,
 - `HTML5 Canvas` for DOM manipulation and rendering,
 - `Web Audio API` for sound generation, processing and control. 
-- Webpack to bundle and serve up the various scripts.
+
 
 All game code will be placed in single javascript file. 
 
 ### Implementation Timeline
 
 **Over the weekend**:
-- [x] Create backround image for gameplay.
-- [x] Create periscope image and make it to response to mouse movements.
+- [ ] Create backround image for gameplay.
+- [ ] Create periscope image and make it to response to mouse movements.
 
 **Day 1**: Create logic to move torpedos
 
-- [x] Make proper animations for moving torpedos in different directions
-- [x] Find and attach appropriate sound when torpedo is fired.
+- [ ] Make proper animations for moving torpedos in different directions
+- [ ] Find and attach appropriate sound when torpedo is fired.
 
 **Day 2**: Add ships to gameplay
 
-- [x] Find ship image models on the internet
-- [x] make them move on the screen
+- [ ] Find ship image models on the internet
+- [ ] make them move on the screen
 
 
 **Day 3**: Create game logic
 
 
-- [x] Set rules when game should be over
-- [x] Count torpedos and destroyed ships
-- [x] Implement collision detections
-- [x] Count destroyed ships
+- [ ] Set rules when game should be over
+- [ ] Count torpedos and destroyed ships
+- [ ] Implement collision detections
+- [ ] Count destroyed ships
 
 **Day 4**: Create initial screen to start the game
 
-- [x] Create initial screen that will display previous game score
-- [x] Build out list of instruments
-- [x] Have a styled `Canvas`, nice looking controls and title
+- [ ] Create initial screen that will display previous game score
+- [ ] Build out list of instruments
+- [ ] Have a styled `Canvas`, nice looking controls and title
 
 
 ### Bonus feature
