@@ -13,7 +13,7 @@ In Sea Raider, player will be able to:
 - [ ] Adjust periscope by moving mouse or using touchpad
 - [ ] Fire Torpedo by pressing left mouse button
 - [ ] Hear sounds on collisions and when torpedo is fired
-
+- [ ] Mute sound 
 
 ### Wireframes
 
